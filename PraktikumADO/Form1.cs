@@ -20,6 +20,11 @@ namespace PraktikumADO
         {
             InitializeComponent();
         }
+
+        private void Koneksi()
+        {
+            
+        }
     }
 }
 
