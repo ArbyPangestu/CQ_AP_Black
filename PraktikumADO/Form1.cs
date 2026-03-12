@@ -26,6 +26,11 @@ namespace PraktikumADO
             string connectionString = "Data Source=LAPTOP-MQ6MDQFG\\ARBYPANGESTU;Initial Catalog=DBAkademikADO;Integrated Security=True";
             conn = new SqlConnection(connectionString);
         }
+
+        private void btnConnect_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
