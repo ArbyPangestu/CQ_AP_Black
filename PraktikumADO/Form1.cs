@@ -23,7 +23,8 @@ namespace PraktikumADO
 
         private void Koneksi()
         {
-            
+            string connectionString = "Data Source=LAPTOP-MQ6MDQFG\\ARBYPANGESTU;Initial Catalog=DBAkademikADO;Integrated Security=True";
+            conn = new SqlConnection(connectionString);
         }
     }
 }
